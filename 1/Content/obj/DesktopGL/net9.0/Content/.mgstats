@@ -1,0 +1,6 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/ball_1.png","C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/bin/DesktopGL/Content/ball.xnb","TextureProcessor","Texture2DContent",8882,223189,0.112072
+"C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/caja_contenedora.png","C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/bin/DesktopGL/Content/caja_contenedora.xnb","TextureProcessor","Texture2DContent",31632,992489,0.1332007
+"C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/explosion.png","C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/bin/DesktopGL/Content/explosion.xnb","TextureProcessor","Texture2DContent",93809,686261,0.1274493
+"C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/fondo_pixel.png","C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/bin/DesktopGL/Content/fondo_pixel.xnb","TextureProcessor","Texture2DContent",1701910,6291541,0.2688556
+"C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/Paleta_1.png","C:/Users/Alumno/Desktop/Nueva carpeta/1/Content/bin/DesktopGL/Content/Paleta_1.xnb","TextureProcessor","Texture2DContent",14322,296197,0.1224206
